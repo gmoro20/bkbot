@@ -40,16 +40,6 @@
         ]
       },
       {
-        "value": 3,
-        "label": "FRONTON",
-        "courts": [
-          {
-            "value": 1,
-            "label": "FRONTON 01"
-          }
-        ]
-      },
-      {
         "value": 5,
         "label": "PADEL CUBIERTO",
         "courts": [
@@ -483,16 +473,6 @@
     "value": 8,
     "label": "ZORROZA",
     "sports": [
-      {
-        "value": 2,
-        "label": "FUTBOL 11",
-        "courts": [
-          {
-            "value": 1,
-            "label": "CAMPO FUTBOL 11 A"
-          }
-        ]
-      },
       {
         "value": 11,
         "label": "FUTBOL 7",
