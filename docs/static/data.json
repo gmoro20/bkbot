@@ -152,20 +152,6 @@
         ]
       },
       {
-        "value": 2,
-        "label": "FUTBOL 11",
-        "courts": [
-          {
-            "value": 1,
-            "label": "CAMPO FUTBOL 11 A"
-          },
-          {
-            "value": 1,
-            "label": "CAMPO FUTBOL 7"
-          }
-        ]
-      },
-      {
         "value": 11,
         "label": "FUTBOL 7",
         "courts": [
